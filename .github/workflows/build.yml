@@ -3,7 +3,7 @@ name: Build SukiSU-Ultra Kernel for Xiaomi Mi 8 (dipper)
 env:
   # 小米8官方内核源码 (Android 9 / Pie, kernel 4.9.112)
   kernel_repository: MiCode/Xiaomi_Kernel_OpenSource
-  kernel_branch: dipper-p-oss
+  kernel_branch: dipper-o-oss
   device: dipper
   defconfig: |
     dipper_user_defconfig
